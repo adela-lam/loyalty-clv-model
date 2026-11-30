@@ -2,7 +2,7 @@
 
 **What is each customer really worth, and what does each retention program add?** Model a loyalty program, a referral program, a replenishment subscription and a paid membership. See their effect on customer lifetime value (CLV) after rewards, discounts, perks and platform fees, plus how fast a new customer pays back what it cost to acquire them.
 
-**[Live demo →](https://adela-lam-clv-model.vercel.app)** · Built by [Adela Lam](https://adelawlam.wordpress.com), brand & marketing leader
+**[Live demo →](https://adela-lam-clv-model.vercel.app)** · Built by [Adela Lam](https://www.adelalam.com), brand & marketing leader
 
 ![Assumptions panel next to a CLV waterfall chart and a payback chart](docs/screenshot.png)
 
@@ -12,7 +12,7 @@
 
 Retention vendors pitch features. Finance asks one question: **what does it add per customer, after it pays for itself?** Most business cases answer with a single blended "loyalty lifts CLV by X%" figure that's hard to pressure-test.
 
-This model splits the answer by program and by assumption. It shows which program earns its fee, which assumptions the result depends on, and how much retention or order frequency a program has to move to be worth it. It's the approach behind the loyalty and referral evaluation work in my [Lifecycle & Loyalty case study](https://adelawlam.wordpress.com/lifecycle-loyalty/). All numbers in the demo are made up.
+This model splits the answer by program and by assumption. It shows which program earns its fee, which assumptions the result depends on, and how much retention or order frequency a program has to move to be worth it. It's the approach behind the loyalty and referral evaluation work in my [Lifecycle & Loyalty case study](https://www.adelalam.com/lifecycle-loyalty). All numbers in the demo are made up.
 
 ## What it models
 
